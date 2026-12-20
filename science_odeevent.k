@@ -1,7 +1,7 @@
 namespace science_odeevent;
 
 import std;
-import .internal.core;
+import .internal.science_odeevent_core;
 
 struct EventResult {
     ok:      bool = false,
@@ -30,7 +30,7 @@ fn detect_crossing(ts: const f64[:], ys: const f64[:], level: f64, dir: i64) -> 
     for i in 0..(ts.len - 1) {
         let g0 = ys[i] - level;
         let g1 = ys[i + 1] - level;
-        if core::dir_matches(g0, g1, dir) {
+        if science_odeevent_core::dir_matches(g0, g1, dir) {
             let frac = (-g0) / (g1 - g0);
             let tc = ts[i] + frac * (ts[i + 1] - ts[i]);
             return EventResult { ok: true, rc: 0, found: true, t_cross: tc, segment: i };

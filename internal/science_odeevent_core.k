@@ -1,4 +1,4 @@
-namespace core;
+namespace science_odeevent_core;
 
 import std;
 

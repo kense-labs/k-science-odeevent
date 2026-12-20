@@ -1,6 +1,6 @@
 # k-science-odeevent
 
-K1633 · 积分事件定位 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1633 · 积分事件定位 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 积分轨迹零交叉事件定位器，按方向过滤上升/下降穿越并用线性插值定位精确穿越时刻。
 
@@ -11,7 +11,7 @@ K1633 · 积分事件定位 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import science_odeevent;`：
 
 ```sh
-k add kense-labs/k-science-odeevent --version "^0.1.0"
+k add kense-labs/k-science-odeevent --version "^0.1.1"
 k lock
 k audit
 ```

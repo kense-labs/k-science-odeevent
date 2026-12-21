@@ -11,14 +11,14 @@ struct EventResult {
     segment: i64  = -1,
 }
 
-fn odeevent_diagnostic(rc: i64) -> const u8[:] {
+inline fn odeevent_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid direction or trajectory length"; }
     return "timestamps not strictly increasing";
 }
 
 // dir: -1=falling, 0=either, 1=rising crossing of y == level
-fn detect_crossing(ts: const f64[:], ys: const f64[:], level: f64, dir: i64) -> EventResult {
+inline fn detect_crossing(ts: const f64[:], ys: const f64[:], level: f64, dir: i64) -> EventResult {
     if dir < -1 || dir > 1 || ts.len < 2 || ys.len != ts.len {
         return EventResult { ok: false, rc: 1, .. };
     }
